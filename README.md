@@ -1,37 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🚛 Transportes Danfer
 
-## Getting Started
+Proyecto desarrollado en **Next.js** para la empresa **Transportes Danfer**.  
+El sitio está desplegado automáticamente en **Railway**, actualizándose cada vez que se realiza un cambio en la rama `master` del repositorio en **GitHub**.
 
-First, run the development server:
+---
+
+## 🧭 Descripción
+
+Esta es una aplicación web moderna construida con **Next.js**, **Javascript** y **Tailwind CSS** (si aplica).  
+Su objetivo es gestionar y mostrar información relacionada con los servicios de transporte de la empresa **Danfer**.
+
+---
+
+## 🛠️ Tecnologías principales
+
+- [Next.js](https://nextjs.org/) – Framework de React para producción  
+- [React](https://reactjs.org/) – Librería para construir interfaces de usuario  
+- [Tailwind CSS](https://tailwindcss.com/) – Framework de estilos (si aplica)  
+- [Railway](https://railway.app/) – Plataforma de despliegue continuo  
+- [GitHub](https://github.com/) – Control de versiones y colaboración
+
+---
+
+## ⚙️ Requisitos previos
+
+Antes de comenzar, asegúrate de tener instalado lo siguiente:
+
+- [Node.js](https://nodejs.org/en/) (versión **18 o superior** recomendada)  
+- [npm](https://www.npmjs.com/) o [yarn](https://yarnpkg.com/)  
+- Acceso al repositorio en GitHub
+
+---
+
+## 🚀 Instalación y uso local
+
+Clona el repositorio y entra en la carpeta del proyecto:
 
 ```bash
+git clone https://github.com/Dextroxitohero/site-danfer
+cd transportes-danfer
+
+1- Instalacion de dependecias:
+
+npm install
+# o
+yarn install
+
+2- Ejecucion del codigo: 
+
 npm run dev
-# or
+# o
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+3- Navegacion de desarollo:
+
+http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🔄 Flujo de trabajo con Git y Railway
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🧱 1. Crear una nueva rama
+Antes de realizar modificaciones, crea una rama nueva desde master:
+```bash
+git checkout -b feature/nueva-funcionalidad
+```
+🧩 2. Realizar y confirmar tus cambios
+Antes de realizar modificaciones, crea una rama nueva desde master:
+```bash
+git add .
+git commit -m "Agrega nueva funcionalidad"
+```
 
-## Learn More
+🚀 3. Subir tu rama a GitHub
+Antes de realizar modificaciones, crea una rama nueva desde master:
+```bash
+git push origin feature/nueva-funcionalidad
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🌐 Despliegue
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+El sitio está desplegado en Railway.
+Cada vez que se realiza un merge a master, Railway detecta el cambio y genera automáticamente un nuevo build y despliegue.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+🤝 Contribuir
+Antes de realizar modificaciones, crea una rama nueva desde master:
+```bash
+git checkout -b feature/nueva-funcionalidad
+```
 
-## Deploy on Vercel
+## 🧑‍💻 Autor - [ Contacto ]
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# site-danfer
+- Desarrollador  – Eric Hernández
+- 📧 tiras_lp@hotmail.com
+- 📞 +52 444 126 1384
