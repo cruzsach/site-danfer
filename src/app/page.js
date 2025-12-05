@@ -49,7 +49,7 @@ export default function Home() {
 				<div className="max-w-[2560px] w-[95%] mx-auto h-[100px] px-4 py-2 hidden md:flex justify-between items-center text-white">
 					<span className="uppercase italic font-bold text-[2rem]">Transportes Danfer</span>
 					<ul className="flex space-x-1">
-						{["inicio", "servicios", "beneficios", "nosotros", "operacion", "contacto"].map(
+						{["inicio", "servicios", "beneficios", "nosotros", "operación", "contacto"].map(
 							(section) => (
 								<li key={section}>
 									<a
@@ -67,7 +67,7 @@ export default function Home() {
 				{/* Menú Móvil */}
 				{menuOpen && (
 					<div className="md:hidden fixed top-0 right-0 w-3/4 h-full bg-white shadow-lg flex flex-col p-8 space-y-6 z-50">
-						{["inicio", "servicios", "beneficios", "nosotros", "operacion", "contacto"].map(
+						{["inicio", "servicios", "beneficios", "nosotros", "operación", "contacto"].map(
 							(section) => (
 								<a
 									key={section}
@@ -107,7 +107,7 @@ export default function Home() {
 							<button
 								className="bg-green-500 text-white py-2 px-8 rounded-full hover:bg-green-700 uppercase font-bold"
 								onClick={handleNavClick("contacto")}
-							>solicita tu cotizacion</button>
+							>solicita tu cotización</button>
 						</div>
 					</div>
 					<div className="w-[90%] flex md:hidden flex-col gap-2 py-8">
@@ -143,7 +143,7 @@ export default function Home() {
 							<button
 								className="bg-green-600 text-white py-2 px-8 rounded-full hover:bg-green-700 uppercase font-bold shadow-lg"
 								onClick={handleNavClick("contacto")}
-							>Solicita tu cotizacion</button>
+							>Solicita tu cotización</button>
 						</div>
 					</div>
 				</div>
@@ -167,7 +167,7 @@ export default function Home() {
 							/>
 							<div className="flex flex-col w-full justify-center items-center">
 								<h3 className="text-[1.3rem] font-bold mt-4 text-center">Envíos exprés</h3>
-								<h4 className="text-[1.1rem] mt-2 text-center">Porque tu tiempo vale: entregas rapidas, seguras y siempre puntuales</h4>
+								<h4 className="text-[1.1rem] mt-2 text-center">Porque tu tiempo vale: entregas rápidas, seguras y siempre puntuales</h4>
 							</div>
 						</div>
 						<div className="w-full flex flex-col justify-start items-center py-12">
@@ -181,7 +181,7 @@ export default function Home() {
 							/>
 							<div className="flex flex-col w-full justify-center items-center">
 								<h3 className="text-[1.3rem] font-bold mt-4 text-center">Servicios de paquetería pesada</h3>
-								<h4 className="text-[1.1rem] mt-2 text-center">Movemos lo que otros no pueden para todo el pais</h4>
+								<h4 className="text-[1.1rem] mt-2 text-center">Movemos lo que otros no pueden para todo el país</h4>
 							</div>
 						</div>
 						<div className="w-full flex flex-col justify-start items-center py-12">
@@ -195,7 +195,7 @@ export default function Home() {
 							/>
 							<div className="flex flex-col w-full justify-center items-center">
 								<h3 className="text-[1.3rem] font-bold mt-4 text-center">Rastreo en tiempo real</h3>
-								<h4 className="text-[1.1rem] mt-2 text-center">Tu envio bajo control monitorea cada etapa con total transporencia y confianza</h4>
+								<h4 className="text-[1.1rem] mt-2 text-center">Tu envio bajo control monitorea cada etapa con total transparencia y confianza</h4>
 							</div>
 						</div>
 						<div className="w-full flex flex-col justify-start items-center py-12">
@@ -277,7 +277,7 @@ export default function Home() {
 										/>
 									</div>
 									<div className="w-full flex flex-col justify-center items-center gap-4 mt-4">
-										<p className="text-[1.2rem] text-gray-700 font-bold">Garantia de entrega</p>
+										<p className="text-[1.2rem] text-gray-700 font-bold">Garantía de entrega</p>
 										<p className="text-gray-600 text-[.9rem] text-center">Cada envío está protegido con procesos rigurosos y personal altamente capacitado, asegurando confianza total en el traslado y cumplimiento puntual de cada entrega, con atención dedicada a la satisfacción del cliente.</p>
 									</div>
 								</div>
@@ -296,7 +296,7 @@ export default function Home() {
 										/>
 									</div>
 									<div className="w-full flex flex-col justify-center items-center gap-4 mt-4">
-										<p className="text-[1.2rem] text-gray-700 font-bold">Atencion personalizada</p>
+										<p className="text-[1.2rem] text-gray-700 font-bold">Atención personalizada</p>
 										<p className="text-gray-600 text-[.9rem] text-center">Nuestro equipo acompaña a cada cliente con un servicio cercano y adaptado a sus necesidades, ofreciendo soluciones confiables y un trato especializado que impulsa relaciones sólidas con negocios y organizaciones.</p>
 									</div>
 								</div>
@@ -379,7 +379,7 @@ export default function Home() {
 										/>
 									</div>
 									<div className="w-full flex flex-col justify-center items-start ml-8 animate__animated animate__fadeInRight">
-										<p className="text-[1.2rem] text-gray-700 font-bold">Garantia de entrega</p>
+										<p className="text-[1.2rem] text-gray-700 font-bold">Garantía de entrega</p>
 										<p className="text-gray-600 text-[.9rem]">Cada envío está protegido con procesos rigurosos y personal altamente capacitado, asegurando confianza total en el traslado y cumplimiento puntual de cada entrega, con atención dedicada a la satisfacción del cliente.</p>
 									</div>
 								</div>
@@ -398,7 +398,7 @@ export default function Home() {
 										/>
 									</div>
 									<div className="w-full flex flex-col justify-center items-start ml-8 animate__animated animate__fadeInRight">
-										<p className="text-[1.3rem] text-gray-700 font-bold">Atencion personalizada</p>
+										<p className="text-[1.3rem] text-gray-700 font-bold">Atención personalizada</p>
 										<p className="text-gray-600 text-[.9rem]">Nuestro equipo acompaña a cada cliente con un servicio cercano y adaptado a sus necesidades, ofreciendo soluciones confiables y un trato especializado que impulsa relaciones sólidas con negocios y organizaciones.</p>
 									</div>
 								</div>
@@ -417,7 +417,7 @@ export default function Home() {
 						<div className="w-full md:w-[90%] mt-10 text-center md:text-start ">
 							<h4 className="text-[1.4rem] text-gray-900 mb-2 font-bold italic">En <span className="text-sky-700">Transporte Danfer</span>, no solo transportamos mercancías, también entregamos confianza, seguridad y puntualidad en cada ruta.</h4>
 							<p className="text-[1.1rem] text-gray-700 mt-6">
-								En transportes Danfer somo una empresa mexicana dedicada a ofrecer soluciones logísticas y de transportes confiable, segura y puntual en todo el pais. Con mas de 25 años de experencia, hemos construido una trayectoria basada en la honestidad, la responsabilidad y el compromiso con cada cliente. Nuestra flota moderna, junto con un equipo altamente capacitado, nos permite garantizar la calidad en cada envío.
+								En Transportes Danfer somos una empresa mexicana dedicada a ofrecer soluciones logísticas y de transportes confiable, segura y puntual en todo el país. Con más de 25 años de experiencia, hemos construido una trayectoria basada en la honestidad, la responsabilidad y el compromiso con cada cliente. Nuestra flota moderna, junto con un equipo altamente capacitado, nos permite garantizar la calidad en cada envío.
 								Nuestra misión es brindar cobertura logística a nivel nacional con altos estándares de calidad, actuando siempre con honradez, compromiso y confianza para convertirnos en la mejor opción de nuestros clientes en el manejo de sus bienes.
 							</p>
 							<p className="text-[1.1rem] text-gray-700 mt-4">
@@ -442,8 +442,8 @@ export default function Home() {
 				</section>
 
 
-				{/* Operacion */}
-				<section id="operacion" className="flex flex-col w-[90%] mx-auto my-14">
+				{/* Operación */}
+				<section id="operación" className="flex flex-col w-[90%] mx-auto my-14">
 					<div className="text-center">
 						<h1 className="text-[2.5rem] font-bold inline border-b-6 border-sky-700 italic">Operación</h1>
 						<h2 className="text-[1.2rem] font-bold italic text-center mt-10">Nuestro equipo gestiona cada operación con excelencia, asegurando envíos confiables y atención personalizada al cliente</h2>
@@ -619,7 +619,7 @@ export default function Home() {
 
 						</div>
 						<div className="w-full flex flex-col justify-start items-start md:p-6">
-							<h4 className="text-gray-950 font-bold">Contactanos</h4>
+							<h4 className="text-gray-950 font-bold">Contáctanos</h4>
 
 							<div className="flex flex-row justify-center items-center gap-2 mt-4 pl-4">
 								<Image
