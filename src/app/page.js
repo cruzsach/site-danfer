@@ -107,7 +107,7 @@ export default function Home() {
 							<button
 								className="bg-green-500 text-white py-2 px-8 rounded-full hover:bg-green-700 uppercase font-bold"
 								onClick={handleNavClick("contacto")}
-							>solicita tu cotizacion</button>
+							>Solicita tu cotización</button>
 						</div>
 					</div>
 					<div className="w-[90%] flex md:hidden flex-col gap-2 py-8">
@@ -143,7 +143,7 @@ export default function Home() {
 							<button
 								className="bg-green-600 text-white py-2 px-8 rounded-full hover:bg-green-700 uppercase font-bold shadow-lg"
 								onClick={handleNavClick("contacto")}
-							>Solicita tu cotizacion</button>
+							>Solicita tu cotización</button>
 						</div>
 					</div>
 				</div>
